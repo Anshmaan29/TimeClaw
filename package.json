@@ -1,0 +1,14 @@
+{
+  "name": "timeclaw",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal runtime helpers for the TimeClaw git-native agent demo",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-agent.mjs",
+    "inspect": "node scripts/inspect-agent.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

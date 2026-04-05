@@ -1,0 +1,19 @@
+spec_version: "1.0"
+name: TimeClaw
+version: "0.1.0"
+description: >
+  A git-native AI agent that treats repository history as memory, explains how
+  it changed across commits, and proposes self-improvements through reviewable
+  Git patches instead of silent mutation.
+preferred_model: gpt-5.4
+skills:
+  - skills/time-travel/SKILL.md
+  - skills/self-reflect/SKILL.md
+  - skills/propose-pr/SKILL.md
+tags:
+  - gitagent
+  - hackathon
+  - git-native-memory
+  - self-improvement
+  - pull-request-driven
+  - auditability
